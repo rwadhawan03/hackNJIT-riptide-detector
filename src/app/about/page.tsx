@@ -36,11 +36,11 @@ const About = () => {
                   </div>
                   <p className="text-[10px] md:text-[2.2vh] opacity-0 group-hover:opacity-100 transition-opacity duration-500 transition-transform transform translate-y-0 group-hover:translate-y-[-65%]">
                     Riptides are a significant threat to beachgoers, surfers,
-                    and boaters. Our mission is to make our shores safer through
-                    cutting-edge technology and data-driven solutions. A website
+                    and boaters. Our mission is to <b>make our shores safer</b> through
+                    <b> cutting-edge technology</b> and <b>data-driven solutions</b>. A website
                     dedicated to tracking riptides plays a pivotal role in
                     keeping you informed, protecting lives, and promoting beach
-                    safety.
+                    safety. So, when you explore the shoreline, you can do so with confidence, knowing that we've got your back!
                   </p>
                 </div>
               </div>
@@ -60,7 +60,7 @@ const About = () => {
             />
             {/* Content for the first column */}
             <div className="animate-pulse">
-              <h1 className="text-[30px] font-bold mb-2">100+</h1>
+              <h1 className="text-[30px] font-bold text-gray-700 mb-2">100+</h1>
               <p className="text-gray-700">number of deaths per year</p>
             </div>
           </div>
@@ -75,7 +75,7 @@ const About = () => {
             />
             {/* Content for the second column */}
             <div className="animate-pulse">
-              <h1 className="text-[30px] font-bold mb-2">5000+</h1>
+              <h1 className="text-[30px] font-bold text-gray-700 mb-2">5000+</h1>
               <p className="text-gray-700">total number of riptides per year</p>
             </div>
           </div>
@@ -90,7 +90,7 @@ const About = () => {
             />
             {/* Content for the third column */}
             <div className="animate-pulse">
-              <h1 className="text-[30px] font-bold mb-2">500+</h1>
+              <h1 className="text-[30px] font-bold text-gray-700 mb-2">500+</h1>
               <p className="text-gray-700">total number of injuries</p>
             </div>
           </div>
@@ -105,7 +105,7 @@ const About = () => {
             />
             {/* Content for the fourth column */}
             <div className="animate-pulse">
-              <h1 className="text-[30px] font-bold mb-2">80%</h1>
+              <h1 className="text-[30px] font-bold text-gray-700 mb-2">80%</h1>
             </div>
             <p className="text-gray-700">
               of lifeguard saves are due to riptides
