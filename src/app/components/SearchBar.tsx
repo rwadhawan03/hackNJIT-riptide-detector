@@ -37,7 +37,7 @@ function SearchBar({ API, position, setPosition, places, setPlaces, setFirstUsed
 
 		const geocodingUrl = `https://maps.googleapis.com/maps/api/geocode/json?address=${encodeURIComponent(
 			addressInput
-		)}&key=AIzaSyC08j2W_ZgnXQD_8agkZSI6roDQKiMZu-A`;
+		)}&key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}`;
 		fetch(geocodingUrl)
 			.then((response) => response.json())
 			.then((data) => {

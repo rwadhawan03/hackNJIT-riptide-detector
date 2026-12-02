@@ -136,7 +136,7 @@ export default function MapSection() {
 				className={`absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-10`}
 			>
 				<SearchBar
-					API="AIzaSyC08j2W_ZgnXQD_8agkZSI6roDQKiMZu-A"
+					API={process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY!}
 					position={position}
 					setPosition={setPosition}
 					places={places[0]}
